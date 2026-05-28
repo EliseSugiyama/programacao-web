@@ -1,0 +1,16 @@
+{
+  "name": "projeto-crud",
+  "version": "1.0.0",
+  "description": "projeto-crud",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "EliseSugiyama",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.4"
+  }
+}
